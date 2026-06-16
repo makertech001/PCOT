@@ -1,0 +1,6 @@
+{
+  "name": "Siri Core",
+  "description": "Adaptive Siri assistant simulator built on Gemini 1.5. Seamlessly parses system schemas to render rich Material 3 control panels, device toggles, and direct smart-home widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
